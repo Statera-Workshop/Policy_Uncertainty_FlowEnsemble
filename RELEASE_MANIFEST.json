@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "w3_uncert_model.pth",
+      "run": "w3_uncert",
+      "sha256": "5a68e88b23525d1b19845620b8ae307a110d4a927466467f1d2dee468c51154d",
+      "bytes": 4317794
+    }
+  ]
+}

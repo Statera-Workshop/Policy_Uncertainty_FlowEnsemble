@@ -1,0 +1,47 @@
+{
+  "model": "w3_uncert_s780",
+  "group": "POLICY",
+  "stage": "S-train",
+  "metric": "auroc_ood_by_uncertainty",
+  "value": 0.9944835,
+  "baseline": null,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.6
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-22 16:11:01",
+  "extra": {
+    "seed": 780,
+    "repo": "lerobot/pusht_keypoints",
+    "source": "cache",
+    "obs_cols": [
+      "observation.state",
+      "observation.environment_state"
+    ],
+    "frames": 25650,
+    "train_episodes": 186,
+    "test_episodes": 20,
+    "train_chunks": 23219,
+    "test_chunks": 2431,
+    "obs_dim": 18,
+    "act_dim": 2,
+    "item": "UncertaintyAwarePolicy",
+    "steps": 200000,
+    "members": 5,
+    "skill_ensemble_mean": 0.907,
+    "spearman_uncertainty_error": 0.5062,
+    "unc_in_mean": 0.008595945313572884,
+    "unc_ood_mean": 0.5006411671638489,
+    "ood": "test observations + N(0, 0.5) noise (normalised units)",
+    "eval_chunks": 2000,
+    "peak_vram_gb": 0.05,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.15198175048492849,
+  "last10_loss": 0.0749855908120051,
+  "steps": 200000,
+  "gpu_h": 0.214,
+  "end": "2026-12-22 16:23:51"
+}
