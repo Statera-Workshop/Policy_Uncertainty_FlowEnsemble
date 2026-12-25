@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| UncertaintyAwarePolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.995 mean over 4 seeds (range 0.994 - 0.995) |
+| UncertaintyAwarePolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.995 mean over 8 seeds (range 0.994 - 0.996) |
 
 ## Method
 
@@ -24,6 +24,10 @@ Paper: Lakshminarayanan et al., Deep Ensembles (arXiv:1612.01474); Lipman et al.
 | w3_uncert_s778 | 778 | pass | auroc_ood_by_uncertainty | 0.995 | 0.153 -> 0.075 | 0.21 | steps=200000, peak_vram_gb=0.050 |
 | w3_uncert_s779 | 779 | pass | auroc_ood_by_uncertainty | 0.994 | 0.152 -> 0.075 | 0.21 | steps=200000, peak_vram_gb=0.050 |
 | w3_uncert_s780 | 780 | pass | auroc_ood_by_uncertainty | 0.994 | 0.152 -> 0.075 | 0.21 | steps=200000, peak_vram_gb=0.050 |
+| w3_uncert_s781 | 781 | pass | auroc_ood_by_uncertainty | 0.995 | 0.152 -> 0.076 | 0.21 | steps=200000, peak_vram_gb=0.050 |
+| w3_uncert_s782 | 782 | pass | auroc_ood_by_uncertainty | 0.995 | 0.152 -> 0.076 | 0.21 | steps=200000, peak_vram_gb=0.050 |
+| w3_uncert_s783 | 783 | pass | auroc_ood_by_uncertainty | 0.996 | 0.153 -> 0.076 | 0.21 | steps=200000, peak_vram_gb=0.050 |
+| w3_uncert_s784 | 784 | pass | auroc_ood_by_uncertainty | 0.994 | 0.152 -> 0.076 | 0.21 | steps=200000, peak_vram_gb=0.050 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
